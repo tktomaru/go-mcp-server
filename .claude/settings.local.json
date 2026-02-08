@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(xargs cat:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(chmod:*)",
+      "Bash(go mod tidy:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:mcp-go.dev)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(go mod init:*)",
+      "Bash(go test:*)",
+      "Bash(go get:*)",
+      "Bash(go vet:*)",
+      "Bash(/mnt/d/tech/go-mcp-server/10_start.sh:*)",
+      "Bash(go build:*)",
+      "Bash(./mcp-server.exe:*)",
+      "Bash(curl:*)",
+      "Bash(go run:*)"
+    ]
+  }
+}

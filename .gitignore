@@ -1,0 +1,16 @@
+# Binaries
+# mcp-server
+# mcp-server.exe
+# *.exe
+
+# Certificates (self-signed)
+certs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
